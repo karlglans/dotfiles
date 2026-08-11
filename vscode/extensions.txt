@@ -1,0 +1,13 @@
+# VS Code Extensions
+# Install all extensions with: cat extensions.txt | grep -v '^#' | xargs -L 1 code --install-extension
+
+# General
+editorconfig.editorconfig
+esbenp.prettier-vscode
+dbaeumer.vscode-eslint
+
+# Git
+eamodio.gitlens
+
+# Utilities
+streetsidesoftware.code-spell-checker
