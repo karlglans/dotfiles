@@ -40,10 +40,10 @@ done
 # Install extensions
 if command -v code &>/dev/null; then
   echo "Installing VS Code extensions..."
-  grep -v '^#' "$VSCODE_SOURCE/extensions.txt" | grep -v '^$' | while read -r ext; do
+  while read -r ext; do
     echo "  Installing: $ext"
     code --install-extension "$ext" --force
-  done
+  done < <(grep -v '^#' "$VSCODE_SOURCE/extensions.txt" | grep -v '^$')
   echo "Extensions installed."
 else
   echo "Warning: 'code' command not found. Skipping extension installation."
